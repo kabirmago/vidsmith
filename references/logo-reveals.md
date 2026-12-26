@@ -1,6 +1,6 @@
 # Five logo reveals
 
-Our own breakdowns of five reveals. Times are positions in the source reel.
+Source: [a logo reveal reel](https://www.instagram.com/reel/DgDL18pvzlF/) by motion designer **François Deverre** ([@francois_dvr](https://www.instagram.com/francois_dvr/)), posted 2026-11-22. The breakdowns are in our own words. Times are positions in his reel.
 
 ## 1. Kyras (2.2-4.1 s): the product becomes the logo
 
@@ -29,6 +29,8 @@ Orange icons in a dashed ring rotate. Cut to a huge cream stroke filling the scr
 ## 5. OST agency (11.9-14.7 s): a lamp reveals it
 
 A hanging lamp lights a French line meaning "they are remarkable". The lamp swings left and the words smear away as the light passes. The beam lands on the logo, which sharpens from a gold blur and cools to white. The lamp swings out.
+
+**Try:** [lamp-reveal](../kit/techniques/lamp-reveal.md).
 
 ## The shared formula
 
