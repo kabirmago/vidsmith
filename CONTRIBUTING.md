@@ -16,7 +16,7 @@ No screenshots, clips, transcripts or copied text.
 
 ## Rules
 
-- No video, image, audio, logo or font files (the only exception is our own `assets/banner.svg`), and no third-party brand assets.
+- No video, image, audio, logo or font files (the only exceptions are our own `assets/banner.svg` and `assets/demo.gif`), and no third-party brand assets.
 - No names of private people, email addresses, local home paths, tokens, account or session IDs, or signed URLs.
 - Mark anything you have not tried yourself as untested.
 - Date any price or plan term ("as of YYYY-MM").

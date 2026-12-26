@@ -10,6 +10,7 @@
 *.jpg
 *.jpeg
 *.gif
+!assets/demo.gif
 *.webp
 *.svg
 !assets/banner.svg

@@ -5,9 +5,14 @@
 [![After Effects](https://img.shields.io/badge/After%20Effects-tested%20on%202027-7a6ff0?style=for-the-badge)](workflow/README.md)
 [![Platform](https://img.shields.io/badge/platform-macOS-333333?style=for-the-badge)](#faq)
 [![Techniques](https://img.shields.io/badge/techniques-16-5b7cfa?style=for-the-badge)](#the-kit)
+[![License](https://img.shields.io/badge/license-MIT-blue?style=for-the-badge)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-2ea44f?style=for-the-badge)](CONTRIBUTING.md)
 
 **vidsmith is a playbook and toolkit for making ads and motion videos with an AI coding agent, Adobe After Effects and ElevenLabs.**
+
+<img src="assets/demo.gif" alt="A typed prompt, a clicked button that becomes the vidsmith logo, then the name" width="100%">
+
+The demo above was built with this repo's own kit: <a href="demo/demo.jsx">demo/demo.jsx</a>
 
 </div>
 
@@ -36,7 +41,7 @@ You describe the film; the agent writes the script, generates the audio, builds 
 - Interface demos: typed prompts, cursor clicks, button transitions
 - Footage montages with titles and word-per-beat cuts
 
-No example media is included: bring your own, and check you have the right to use it.
+The repo ships no footage, logos or fonts of other brands: bring your own, and check you have the right to use them.
 
 ## Installation
 
@@ -100,6 +105,7 @@ Read [`lessons.md`](lessons.md) before your first film.
 | [`kit/lib.jsx`](kit/lib.jsx) | Shared ExtendScript helpers |
 | [`kit/techniques/`](kit/techniques/README.md) | One file per motion trick |
 | [`references/`](references/README.md) | What we learned from other films |
+| [`demo/`](demo/demo.jsx) | Source of the demo animation |
 | [`lessons.md`](lessons.md) | Mistakes we made so you don't |
 
 [Back to top](#readme)
@@ -153,7 +159,7 @@ Some are listed in [setup](setup/README.md#2-other-ae-mcp-options-untested-by-us
 We measured about 271 credits for 17 s of voiceover, 465 for 31 s of music and 3 to 7 for a short sound effect. Check current ElevenLabs terms.
 
 **Can I use this commercially?**
-This repository has no licence file yet. Separately, anything you make must respect the terms of your tools and the rights in your footage, logos and fonts.
+This repository is [MIT licensed](LICENSE). Separately, anything you make must respect the terms of your tools and the rights in your footage, logos and fonts.
 
 ## Contributing
 
