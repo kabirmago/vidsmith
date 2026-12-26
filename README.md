@@ -4,7 +4,7 @@
 
 [![After Effects](https://img.shields.io/badge/After%20Effects-tested%20on%202027-7a6ff0?style=for-the-badge)](workflow/README.md)
 [![Platform](https://img.shields.io/badge/platform-macOS-333333?style=for-the-badge)](#faq)
-[![Techniques](https://img.shields.io/badge/techniques-16-5b7cfa?style=for-the-badge)](#the-kit)
+[![Techniques](https://img.shields.io/badge/techniques-19-5b7cfa?style=for-the-badge)](#the-kit)
 [![License](https://img.shields.io/badge/license-MIT-blue?style=for-the-badge)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-2ea44f?style=for-the-badge)](CONTRIBUTING.md)
 
@@ -118,6 +118,9 @@ The previews are the kit's own snippets rendered in After Effects 2027, with dra
 |---|---|---|---|
 | <img src="assets/techniques/button-world.gif" alt="A shape fills the frame, then shrinks into the next scene" width="260"> | [button-world](kit/techniques/button-world.md) | A shape fills the frame, then shrinks into the next scene | Transitions |
 | <img src="assets/techniques/button-flood.gif" alt="Button colour floods the screen" width="260"> | [button-flood](kit/techniques/button-flood.md) | Button colour floods the screen | Transitions |
+| <img src="assets/techniques/pixel-wipe.gif" alt="Pixels sweep across and hide the scene change" width="260"> | [pixel-wipe](kit/techniques/pixel-wipe.md) | Pixels sweep across and hide the scene change | Transitions |
+| <img src="assets/techniques/cursor-becomes-object.gif" alt="A text cursor turns into the next scene's object" width="260"> | [cursor-becomes-object](kit/techniques/cursor-becomes-object.md) | A text cursor turns into the next scene's object | Transitions |
+| <img src="assets/techniques/zoom-into-canvas.gif" alt="The camera pushes into a window until it is the next scene" width="260"> | [zoom-into-canvas](kit/techniques/zoom-into-canvas.md) | The camera pushes into a window until it is the next scene | Transitions |
 | <img src="assets/techniques/typed-text.gif" alt="Typing via expression" width="260"> | [typed-text](kit/techniques/typed-text.md) | Typing via expression | Interface |
 | <img src="assets/techniques/cursor-press.gif" alt="Cursor moves and clicks" width="260"> | [cursor-press](kit/techniques/cursor-press.md) | Cursor moves and clicks | Interface |
 | <img src="assets/techniques/rise-in-text.gif" alt="Text rises and fades in" width="260"> | [rise-in-text](kit/techniques/rise-in-text.md) | Text rises and fades in | Type |
@@ -144,6 +147,8 @@ Inspiration, not templates: take the principle, never copy the look.
 | [Suno Studio launch film](references/suno-studio-launch.md) | One object keeps transforming |
 | [Migma x OpenAI Dots](references/migma-openai-dots.md) | Scene changes joined by interface actions |
 | [Five logo reveals](references/logo-reveals.md), from a reel by [François Deverre](https://www.instagram.com/reel/DgDL18pvzlF/) | Ways to earn the logo |
+| [A blank canvas](references/aneesmotion-blank-canvas.md), by [Anees](https://www.instagram.com/reel/DhZDWMIvpti/) | One object and colour carry the story |
+| [Lotus particle hero](references/lotus-particle-hero.md), by [Niki Aroca](https://www.instagram.com/reel/DhXZqupIuF5/) | The logo becomes the main visual |
 | [Design research](references/design-research.md) | How we research style before designing |
 
 ## FAQ

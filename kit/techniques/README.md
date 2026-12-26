@@ -6,6 +6,9 @@ One file per trick. To try an ExtendScript snippet, save it as `kit/scratch/try.
 |---|---|
 | [button-world](button-world.md) | A shape fills the frame, then shrinks into the next scene |
 | [button-flood](button-flood.md) | Button colour floods the screen |
+| [pixel-wipe](pixel-wipe.md) | Pixels sweep across and hide the scene change |
+| [cursor-becomes-object](cursor-becomes-object.md) | A text cursor turns into the next scene's object |
+| [zoom-into-canvas](zoom-into-canvas.md) | The camera pushes into a window until it is the next scene |
 | [typed-text](typed-text.md) | Typing via expression |
 | [cursor-press](cursor-press.md) | Cursor moves and clicks |
 | [rise-in-text](rise-in-text.md) | Text rises and fades in |
@@ -21,4 +24,4 @@ One file per trick. To try an ExtendScript snippet, save it as `kit/scratch/try.
 | [close-up-pull-back](close-up-pull-back.md) | Logo reveal: huge stroke, then pull back |
 | [lamp-reveal](lamp-reveal.md) | Logo reveal: light finds it |
 
-**Status:** all fifteen ExtendScript snippets ran on After Effects 2027 (macOS) on 2026-12-27 and a frame from each visual one was checked.
+**Status:** all eighteen ExtendScript snippets ran on After Effects 2027 (macOS) on 2026-12-27 and a frame from each visual one was checked.
