@@ -12,6 +12,7 @@
 *.gif
 *.webp
 *.svg
+!assets/banner.svg
 *.psd
 *.ai
 *.eps
