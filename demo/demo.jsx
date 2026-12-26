@@ -1,93 +1,91 @@
-// The 10 s demo in the README, built only with the repo's own kit. Run it in After Effects; it adds a comp "demo".
-// Reveal rules (references/logo-reveals.md): start with something that isn't the logo, let one action
-// build it, icon first and name second, change the background at the lock, then hold still.
-// Borrowed: button-becomes-the-world, a swooping ball with a trail, a focus frame that snaps shut.
+// The demo: watch the ad build itself. A request is typed, an editor opens, the video assembles
+// layer by layer, then the preview grows to fill the screen. Built only with the repo's kit.
 $.evalFile(File($.fileName).parent.parent.fsName + "/kit/lib.jsx");
 (function () {
-  var BG = [.063, .063, .078], PAPER = [.969, .965, .949], BLUE = [.357, .486, .98], INK = BG, GREY = [.66, .66, .64];
-  K.comp("demo", 10);
+  var BG = [.063, .063, .078], PANEL = [.102, .102, .125], EDGE = [.18, .18, .22], PAPER = [.969, .965, .949],
+      BLUE = [.357, .486, .98], GREY = [.55, .55, .58], SOFT = [.82, .82, .84], D = 15, MONO = "Menlo-Regular";
+  function at(l, list) { K.keys(K.tr(l, "ADBE Position"), list); }
   function sc(l, list) { K.keys(K.tr(l, "ADBE Scale"), list); }
   function op(l, list) { K.keys(K.tr(l, "ADBE Opacity"), list); }
-  function at(l, list) { K.keys(K.tr(l, "ADBE Position"), list); }
+  function pop(l, t) { sc(l, [[t, [0, 0]], [t + .3, [115, 115]], [t + .5, [100, 100]]]); return l; }
 
-  // 1. not the logo: a prompt
-  var paper = K.solid(PAPER, "paper", 0, 10);
-  var box = K.rect(0, 2.9, 960, 540, 1080, 170, 36, K.WHITE, [.86, .85, .82], 3); K.rise(box, .05, 40);
-  var line = "make me a 10 second ad";
-  K.rise(K.typeOn(K.text(line, 52, INK, 480, 558, K.FONT, 0, 2.9), line, .3, 22), .05, 40);
-  // the burst that flips the background; it sits under the mark
-  var wipe = K.rect(5.85, 10, 1105.5, 480, 200, 200, 100, BG);
-  sc(wipe, [[5.85, [60, 60]], [6.35, [2400, 2400]]]);
-
-  // 2. one action: click, squash, flood, shrink to a ball
-  var b1 = K.rect(.1, 10, 1420, 540, 104, 104, 26, BLUE);
-  var cur = K.cursor(1.35, 2.6, [[1.35, [1720, 930]], [2.0, [1432, 552]]]);
-  at(b1, [[2.45, [1420, 540]], [2.95, [960, 540]], [3.45, [960, 540]]]);
-  sc(b1, [[2.02, [100, 100]], [2.1, [84, 84]], [2.24, [100, 100]], [2.4, [76, 76]], [2.95, [2200, 2200]], [3.0, [2200, 2200]], [3.42, [81, 81]]]);
-  var round = K.rectPath(b1).property("ADBE Vector Rect Roundness");
-  K.keys(round, [[3.0, 26], [3.42, 52], [4.45, 52], [4.62, 26]]);
-
-  // swoop with a trail (same path, a few frames late, smaller and fainter)
-  var arc = [[960, 540], [1330, 330], [960, 190], [590, 370], [799.5, 480]], when = [3.45, 3.72, 3.96, 4.2, 4.48];
-  function swoop(l, late) { for (var i = 0; i < arc.length; i++) K.tr(l, "ADBE Position").setValueAtTime(when[i] + late, arc[i]); }
-  swoop(b1, 0);
-  for (var g = 1; g <= 7; g++) {
-    var late = g * .03, ghost = K.rect(3.45 + late, 4.48 + late, 960, 540, 84, 84, 42, BLUE);
-    swoop(ghost, late); K.tr(ghost, "ADBE Opacity").setValue(60 - g * 7); K.tr(ghost, "ADBE Scale").setValue([100 - g * 9, 100 - g * 9]);
-    ghost.moveAfter(b1);
-  }
-
-  // 3. it lands and grows up: square -> rounder -> circle, each with a small overshoot
-  sc(b1, [[4.48, [81, 81]], [4.56, [104, 62]], [4.68, [72, 95]], [4.8, [81, 81]]]);
-  function split(a, size, radius, from, to) {
-    var l = K.rect(a, 10, from, 480, size, size, radius, BLUE);
-    at(l, [[a, [from, 480]], [a + .24, [to + 16, 480]], [a + .4, [to, 480]]]);
-    sc(l, [[a, [30, 30]], [a + .24, [116, 116]], [a + .4, [100, 100]]]);
-    return l;
-  }
-  var b2 = split(4.72, 120, 48, 799.5, 931.5), b3 = split(4.95, 168, 84, 931.5, 1105.5);
-  var marks = [b1, b2, b3];
-
-  // focus frame snaps shut around the three pieces
-  var corners = [[718, 362, 1, 1], [1228, 362, -1, 1], [718, 598, 1, -1], [1228, 598, -1, -1]];
-  for (var c = 0; c < 4; c++) {
-    var q = corners[c], br = K.path(5.38, 6.05, q[0], q[1], [[0, 56 * q[3]], [0, 0], [56 * q[2], 0]], INK, 10);
-    at(br, [[5.38, [q[0] - 260 * q[2], q[1] - 180 * q[3]]], [5.68, [q[0] + 12 * q[2], q[1] + 12 * q[3]]], [5.8, [q[0], q[1]]], [5.85, [q[0], q[1]]], [6.05, [q[0] - 320 * q[2], q[1] - 220 * q[3]]]]);
-    op(br, [[5.38, 0], [5.5, 100], [5.85, 100], [6.05, 0]]);
-  }
-
-  // 4. the lock: background bursts dark from the circle, two rings, a pop, then the lockup
-  for (var r = 0; r < 2; r++) {
-    var t0 = 5.85 + r * .14, ring = K.rect(t0, t0 + .8, 1105.5, 480, 200, 200, 100, null, BLUE, 5 - r * 2);
-    sc(ring, [[t0, [80, 80]], [t0 + .8, [640, 640]]]); op(ring, [[t0, 90], [t0 + .8, 0]]);
-  }
-  var centred = [799.5, 931.5, 1105.5], homes = [424.5, 556.5, 730.5], fade = [35, 65, 100], size = [81, 100, 100];
+  // ===== the ad being made (its own comp, shown in the preview) =====
+  var card = K.comp("demo-card", D);
+  K.solid([.13, .13, .16], "empty canvas", 0, D);
+  var sheet = K.rect(4.7, D, 960, 540, 200, 200, 100, PAPER); sc(sheet, [[4.7, [0, 0]], [5.5, [1200, 1200]]]);
+  var h1 = K.text("Say what you want.", 150, BG, 960, 520, K.BOLD, 6.0, 9.8, "c", -35); K.rise(h1, 6.0, 90);
+  var h2 = K.text("Watch it get built.", 150, BLUE, 960, 700, K.BOLD, 7.3, 9.8, "c", -35); K.rise(h2, 7.3, 90);
+  var burst = K.rect(9.4, D, 960, 540, 200, 200, 100, BG); sc(burst, [[9.4, [0, 0]], [10.0, [1200, 1200]]]);
+  var spec = [[424.5, 84, 21, 35], [556.5, 120, 48, 65], [730.5, 168, 84, 100]], marks = [];
   for (var i = 0; i < 3; i++) {
-    K.tr(marks[i], "ADBE Position").setValueAtTime(5.98, [centred[i], 480]);
-    at(marks[i], [[5.98 + i * .05, [centred[i], 480]], [6.55 + i * .05, [homes[i] - 14, 480]], [6.75 + i * .05, [homes[i], 480]]]);
-    sc(marks[i], [[5.8, [size[i], size[i]]], [5.88, [size[i] * .8, size[i] * .8]], [6.02, [size[i] * 1.16, size[i] * 1.16]], [6.18, [size[i], size[i]]]]);
-    op(marks[i], [[5.9, 100], [6.2, fade[i]]]);
-    marks[i].moveToBeginning();
+    var t = 8.5 + i * .18, m = K.rect(t, D, spec[i][0] + 375, 250, spec[i][1], spec[i][1], spec[i][2], BLUE);
+    pop(m, t);
+    at(m, [[9.4, [spec[i][0] + 375, 250]], [10.1, [spec[i][0], 480]]]);
+    op(m, [[9.4, 100], [10.1, spec[i][3]]]);
+    marks.push(m);
   }
-  cur.moveToBeginning();
+  var name = K.text("vidsmith", 192, PAPER, 892, 540, K.BOLD, 10.0, D, "l", -15);
+  K.letters(name, 10.05, .8);
+  K.rise(K.text("Motion videos, built by an AI agent", 45, GREY, 901, 621, K.FONT, 10.8, D), 10.8, 24);
+  K.rise(K.text("github.com/kabirmago/vidsmith", 40, GREY, 960, 920, K.FONT, 12.8, D, "c", 10), 12.8, 20);
 
-  // 5. name second: letters rise one after another
-  var name = K.text("vidsmith", 192, PAPER, 892, 540, K.BOLD, 6.45, 10, "l", -15);
-  var an = K.letters(name, 6.48, .6);
-  an.property("ADBE Text Animator Properties").addProperty("ADBE Text Position 3D").setValue([0, 110, 0]);
-  var tag = K.text("Motion videos, built by an AI agent", 45, GREY, 901, 621, K.FONT, 7.05, 10); K.rise(tag, 7.05, 24);
+  // ===== the editor =====
+  var main = K.comp("demo", D);
+  K.solid(BG, "bg", 0, D);
+  // preview and timeline slide in
+  var frame = K.rect(3.2, D, 1260, 389, 1248, 706, 18, null, EDGE, 4);
+  var view = main.layers.add(card); K.span(view, 3.2, D);
+  at(view, [[3.2, [2600, 389]], [4.0, [1260, 389]], [11.5, [1260, 389]], [12.7, [960, 540]]]);
+  sc(view, [[11.5, [64.5, 64.5]], [12.7, [100, 100]]]);
+  at(frame, [[3.2, [2600, 389]], [4.0, [1260, 389]]]); op(frame, [[11.5, 100], [11.8, 0]]);
+  var ui = [];
+  var tl = K.rect(3.4, D, 1260, 903, 1240, 274, 18, PANEL, EDGE, 3); at(tl, [[3.4, [1260, 1300]], [4.2, [1260, 903]]]); ui.push(tl);
+  // request panel: a wide prompt that becomes the side column
+  var side = K.rect(.1, D, 960, 540, 1300, 190, 34, PANEL, EDGE, 3); ui.push(side);
+  var path = K.rectPath(side);
+  K.keys(path.property("ADBE Vector Rect Size"), [[3.0, [1300, 190]], [3.9, [560, 1000]]]);
+  at(side, [[3.0, [960, 540]], [3.9, [320, 540]]]);
+  var ask = "make an ad for vidsmith";
+  var big = K.typeOn(K.text(ask, 60, PAPER, 560, 562, MONO, .1, 3.1), ask, .6, 14);
+  K.text("\u203a", 80, BLUE, 420, 566, K.BOLD, .1, 3.1);
+  var caret = K.rect(.1, 3.1, 600, 540, 20, 70, 2, BLUE);
+  K.tr(caret, "ADBE Position").expression = 'var n = Math.max(0, Math.min(' + ask.length + ', Math.floor((time - .6) * 14))); [566 + n * 36.1, 540]';
+  K.tr(caret, "ADBE Opacity").expression = 'time > .6 && time < 2.3 ? 100 : (Math.floor(time * 2.4) % 2 ? 0 : 100)';
 
-  // 6. the timeline: keyframes pop as the playhead passes, then hold
-  var rail = K.rect(6.6, 10, 960, 720, 1560, 3, 0, [.23, .23, .26]); sc(rail, [[6.6, [0, 100]], [7.15, [100, 100]]]);
-  var dx = [360, 840, 1050, 1530];
-  for (var d = 0; d < 4; d++) {
-    var t = 7.1 + 1.1 * (dx[d] - 180) / 1560;
-    var k = K.rect(t, 10, dx[d], 720, 18, 18, 0, PAPER); K.tr(k, "ADBE Rotate Z").setValue(45);
-    sc(k, [[t, [0, 0]], [t + .14, [170, 170]], [t + .28, [100, 100]]]);
+  var you = K.text("\u203a " + ask, 27, PAPER, 76, 120, MONO, 3.9, D); K.rise(you, 3.9, 20); ui.push(you);
+
+  // each step: a chat line, a timeline layer, and something new in the preview
+  var steps = [[4.6, "Painting the background", "background"], [5.9, "Writing the headline", "headline"],
+               [7.2, "Adding the second line", "subline"], [8.4, "Animating the logo", "logo"], [9.9, "Revealing the name", "name"]];
+  function tx(s) { return 860 + (s - 4) / 7.4 * 1000; }
+  for (var k = 0; k < steps.length; k++) {
+    var s = steps[k][0], y = 200 + k * 78, row = 808 + k * 46;
+    var dot = K.rect(s, D, 90, y - 9, 18, 18, 9, BLUE); pop(dot, s); ui.push(dot);
+    var say = K.text(steps[k][1], 29, SOFT, 118, y, K.FONT, s, D); K.rise(say, s, 20); ui.push(say);
+    var lab = K.text(steps[k][2], 24, GREY, 668, row + 8, MONO, s, D); K.rise(lab, s, 14); ui.push(lab);
+    var x0 = tx(s), w = 1860 - x0;
+    var bar = K.rect(s, D, x0, row, 0, 30, 8, BLUE);
+    K.keys(K.rectPath(bar).property("ADBE Vector Rect Size"), [[s, [0, 30]], [s + .5, [w, 30]]]);
+    at(bar, [[s, [x0, row]], [s + .5, [x0 + w / 2, row]]]);
+    K.tr(bar, "ADBE Opacity").setValue(45); ui.push(bar);
+    for (var d = 0; d < 2; d++) {
+      var key = K.rect(s + d * .3, D, x0 + 14 + d * 62, row, 14, 14, 0, PAPER);
+      K.tr(key, "ADBE Rotate Z").setValue(45); pop(key, s + d * .3); ui.push(key);
+    }
   }
-  var head = K.rect(7.1, 10, 180, 720, 5, 66, 0, BLUE); at(head, [[7.1, [180, 720]], [8.3, [1200, 720]]]);
-  var url = K.text("github.com/kabirmago/vidsmith", 34, GREY, 960, 960, K.FONT, 8.1, 10, "c", 10); K.rise(url, 8.1, 20);
+  var head = K.rect(4.2, D, 860, 900, 4, 250, 0, PAPER); at(head, [[4.2, [860, 900]], [4.6, [tx(4.6), 900]]]);
+  K.keys(K.tr(head, "ADBE Position"), [[11.4, [tx(11.4), 900]]], true); ui.push(head);
+  var done = K.text("\u2713 rendered", 34, BLUE, 76, 640, K.BOLD, 11.1, D); K.rise(done, 11.1, 20); ui.push(done);
 
-  K.c.motionBlur = true;
-  for (var m = 1; m <= K.c.numLayers; m++) K.c.layer(m).motionBlur = true;
+  // the editor falls away and the ad takes the screen
+  for (var u = 0; u < ui.length; u++) op(ui[u], [[11.5, K.tr(ui[u], "ADBE Opacity").valueAtTime(11.5, false)], [11.9, 0]]);
+  view.moveToBeginning();
+
+  var comps = [card, main];
+  for (var c = 0; c < 2; c++) {
+    comps[c].motionBlur = true;
+    for (var n = 1; n <= comps[c].numLayers; n++) comps[c].layer(n).motionBlur = true;
+  }
+  caret.motionBlur = false;
+  main.openInViewer();
 })();

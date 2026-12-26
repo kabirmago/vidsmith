@@ -10,9 +10,9 @@
 
 **vidsmith is a playbook and toolkit for making ads and motion videos with an AI coding agent, Adobe After Effects and ElevenLabs.**
 
-<img src="assets/demo.gif" alt="A typed prompt, a clicked button that becomes the vidsmith logo, then the name" width="100%">
+<img src="assets/demo.gif" alt="A request is typed, an editor builds the ad layer by layer, and the finished vidsmith ad fills the screen" width="100%">
 
-The demo above was built with this repo's own kit: <a href="demo/demo.jsx">demo/demo.jsx</a>
+The demo above is an animation (not a screen recording), built with this repo's own kit: <a href="demo/demo.jsx">demo/demo.jsx</a>
 
 </div>
 
