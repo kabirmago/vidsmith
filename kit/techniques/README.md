@@ -15,5 +15,10 @@ One file per trick. To try an ExtendScript snippet, save it as `kit/scratch/try.
 | [logo-lockup](logo-lockup.md) | End card |
 | [music-ducking](music-ducking.md) | Music drops under voice |
 | [synth-sfx](synth-sfx.md) | Whoosh and boom from ffmpeg |
+| [focus-frame](focus-frame.md) | Logo reveal: product narrows to a dot |
+| [click-together](click-together.md) | Logo reveal: pieces assemble |
+| [ball-draws-logo](ball-draws-logo.md) | Logo reveal: a ball draws the mark |
+| [close-up-pull-back](close-up-pull-back.md) | Logo reveal: huge stroke, then pull back |
+| [lamp-reveal](lamp-reveal.md) | Logo reveal: light finds it |
 
-**Status:** all ten ExtendScript snippets ran on After Effects 2027 (macOS) on 2026-12-27 and a frame from each visual one was checked.
+**Status:** all fifteen ExtendScript snippets ran on After Effects 2027 (macOS) on 2026-12-27 and a frame from each visual one was checked.

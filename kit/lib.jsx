@@ -104,5 +104,33 @@ var K = (function () {
     var l = K.c.layers.add(K.item(path)); l.startTime = at; if (len) l.outPoint = at + len;
     l.property("ADBE Audio Group").property("ADBE Audio Levels").setValue([db, db]); return l;
   };
+  // open stroked path with round ends; inT/outT are optional bezier tangents
+  K.path = function (a, b, x, y, pts, col, width, inT, outT) {
+    var l = K.shape(a, b, x, y), g = group(l), p = g.addProperty("ADBE Vector Shape - Group"), s = new Shape();
+    s.vertices = pts; if (inT) s.inTangents = inT; if (outT) s.outTangents = outT; s.closed = false;
+    p.property("ADBE Vector Shape").setValue(s); paint(g, null, col, width);
+    var st = g.property("ADBE Vector Graphic - Stroke");
+    st.property("ADBE Vector Stroke Line Cap").setValue(2); st.property("ADBE Vector Stroke Line Join").setValue(2);
+    return l;
+  };
+  // add Trim Paths to a shape layer and return its End property (0-100), for drawing on
+  K.trimEnd = function (l) {
+    var g = l.property("ADBE Root Vectors Group").property(1).property("ADBE Vectors Group");
+    return g.addProperty("ADBE Vector Filter - Trim").property("ADBE Vector Trim End");
+  };
+  // invisible parent at x,y. Parent layers to it first, then key them relative to that point.
+  K.hub = function (x, y) {
+    var n = K.c.layers.addNull(K.D); K.tr(n, "ADBE Position").setValue([x, y]); return n;
+  };
+  // letters of a text layer appear one by one between t and t + dur; returns the animator
+  K.letters = function (l, t, dur) {
+    var a = l.property("ADBE Text Properties").property("ADBE Text Animators").addProperty("ADBE Text Animator");
+    a.property("ADBE Text Animator Properties").addProperty("ADBE Text Opacity").setValue(0);
+    var sel = a.property("ADBE Text Selectors").addProperty("ADBE Text Selector");
+    K.keys(sel.property("ADBE Text Percent Start"), [[t, 0], [t + dur, 100]], true);
+    return a;
+  };
+  // add an effect by match name and return it
+  K.fx = function (l, name) { return l.property("ADBE Effect Parade").addProperty(name); };
   return K;
 })();

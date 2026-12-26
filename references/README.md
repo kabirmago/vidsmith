@@ -6,6 +6,7 @@ Inspiration, not templates. Take the principle (how scenes connect, how pace and
 |---|---|
 | [suno-studio-launch](suno-studio-launch.md) | One object keeps transforming; almost no cuts |
 | [migma-openai-dots](migma-openai-dots.md) | Fast scene changes joined by interface actions |
+| [logo-reveals](logo-reveals.md) | Five ways to earn the logo |
 | [design-research](design-research.md) | How we research style before designing |
 
 Add one using [CONTRIBUTING.md](../CONTRIBUTING.md).
