@@ -2,6 +2,8 @@
 
 Two marks rise in on black with a thin divider and a disclaimer line. Use official logo files that you have permission to use, and never redraw them. For unofficial work, say so on screen.
 
+![logo-lockup preview](../../assets/techniques/logo-lockup.gif)
+
 ```javascript
 $.evalFile(File($.fileName).parent.parent.fsName + "/lib.jsx");
 var LEFT = "/path/to/logo-a.png", RIGHT = "/path/to/logo-b.png"; // edit these

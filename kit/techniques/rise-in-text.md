@@ -2,6 +2,8 @@
 
 Text slides up a few dozen pixels while fading in. Stagger lines by 0.2 to 1 s.
 
+![rise-in-text preview](../../assets/techniques/rise-in-text.gif)
+
 ```javascript
 $.evalFile(File($.fileName).parent.parent.fsName + "/lib.jsx");
 K.comp("rise-in", 3);

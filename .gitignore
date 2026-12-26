@@ -11,6 +11,7 @@
 *.jpeg
 *.gif
 !assets/demo-build.gif
+!assets/techniques/*.gif
 *.webp
 *.svg
 !assets/banner.svg

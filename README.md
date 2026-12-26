@@ -112,24 +112,26 @@ Read [`lessons.md`](lessons.md) before your first film.
 
 ## The kit
 
-| Group | Technique | What it does |
-|---|---|---|
-| Transitions | [button-world](kit/techniques/button-world.md) | A shape fills the frame, then shrinks into the next scene |
-| Transitions | [button-flood](kit/techniques/button-flood.md) | Button colour floods the screen |
-| Interface | [typed-text](kit/techniques/typed-text.md) | Typing via expression |
-| Interface | [cursor-press](kit/techniques/cursor-press.md) | Cursor moves and clicks |
-| Type | [rise-in-text](kit/techniques/rise-in-text.md) | Text rises and fades in |
-| Type | [lower-third](kit/techniques/lower-third.md) | Product title over a blurred scrim |
-| Type | [word-per-beat](kit/techniques/word-per-beat.md) | One word per beat |
-| Footage | [footage-cover-push](kit/techniques/footage-cover-push.md) | Fill frame, slow push, in-points |
-| Logo | [logo-lockup](kit/techniques/logo-lockup.md) | End card |
-| Logo reveal | [focus-frame](kit/techniques/focus-frame.md) | Product narrows to a dot |
-| Logo reveal | [click-together](kit/techniques/click-together.md) | Pieces assemble |
-| Logo reveal | [ball-draws-logo](kit/techniques/ball-draws-logo.md) | A ball draws the mark |
-| Logo reveal | [close-up-pull-back](kit/techniques/close-up-pull-back.md) | Huge stroke, then pull back |
-| Logo reveal | [lamp-reveal](kit/techniques/lamp-reveal.md) | Light finds the logo |
-| Sound | [music-ducking](kit/techniques/music-ducking.md) | Music drops under voice |
-| Sound | [synth-sfx](kit/techniques/synth-sfx.md) | Whoosh and boom from ffmpeg |
+The previews are the kit's own snippets rendered in After Effects 2027, with drawn stand-ins for footage and logos. The two sound previews are diagrams, since GIFs are silent.
+
+| Preview | Technique | What it does | Group |
+|---|---|---|---|
+| <img src="assets/techniques/button-world.gif" alt="A shape fills the frame, then shrinks into the next scene" width="260"> | [button-world](kit/techniques/button-world.md) | A shape fills the frame, then shrinks into the next scene | Transitions |
+| <img src="assets/techniques/button-flood.gif" alt="Button colour floods the screen" width="260"> | [button-flood](kit/techniques/button-flood.md) | Button colour floods the screen | Transitions |
+| <img src="assets/techniques/typed-text.gif" alt="Typing via expression" width="260"> | [typed-text](kit/techniques/typed-text.md) | Typing via expression | Interface |
+| <img src="assets/techniques/cursor-press.gif" alt="Cursor moves and clicks" width="260"> | [cursor-press](kit/techniques/cursor-press.md) | Cursor moves and clicks | Interface |
+| <img src="assets/techniques/rise-in-text.gif" alt="Text rises and fades in" width="260"> | [rise-in-text](kit/techniques/rise-in-text.md) | Text rises and fades in | Type |
+| <img src="assets/techniques/lower-third.gif" alt="Product title over a blurred scrim" width="260"> | [lower-third](kit/techniques/lower-third.md) | Product title over a blurred scrim | Type |
+| <img src="assets/techniques/word-per-beat.gif" alt="One word per beat" width="260"> | [word-per-beat](kit/techniques/word-per-beat.md) | One word per beat | Type |
+| <img src="assets/techniques/footage-cover-push.gif" alt="Fill frame, slow push, in-points" width="260"> | [footage-cover-push](kit/techniques/footage-cover-push.md) | Fill frame, slow push, in-points | Footage |
+| <img src="assets/techniques/logo-lockup.gif" alt="End card" width="260"> | [logo-lockup](kit/techniques/logo-lockup.md) | End card | Logo |
+| <img src="assets/techniques/focus-frame.gif" alt="Product narrows to a dot" width="260"> | [focus-frame](kit/techniques/focus-frame.md) | Product narrows to a dot | Logo reveal |
+| <img src="assets/techniques/click-together.gif" alt="Pieces assemble" width="260"> | [click-together](kit/techniques/click-together.md) | Pieces assemble | Logo reveal |
+| <img src="assets/techniques/ball-draws-logo.gif" alt="A ball draws the mark" width="260"> | [ball-draws-logo](kit/techniques/ball-draws-logo.md) | A ball draws the mark | Logo reveal |
+| <img src="assets/techniques/close-up-pull-back.gif" alt="Huge stroke, then pull back" width="260"> | [close-up-pull-back](kit/techniques/close-up-pull-back.md) | Huge stroke, then pull back | Logo reveal |
+| <img src="assets/techniques/lamp-reveal.gif" alt="Light finds the logo" width="260"> | [lamp-reveal](kit/techniques/lamp-reveal.md) | Light finds the logo | Logo reveal |
+| <img src="assets/techniques/music-ducking.gif" alt="Music drops under voice" width="260"> | [music-ducking](kit/techniques/music-ducking.md) | Music drops under voice | Sound |
+| <img src="assets/techniques/synth-sfx.gif" alt="Whoosh and boom from ffmpeg" width="260"> | [synth-sfx](kit/techniques/synth-sfx.md) | Whoosh and boom from ffmpeg | Sound |
 
 [Back to top](#readme)
 
@@ -141,7 +143,7 @@ Inspiration, not templates: take the principle, never copy the look.
 |---|---|
 | [Suno Studio launch film](references/suno-studio-launch.md) | One object keeps transforming |
 | [Migma x OpenAI Dots](references/migma-openai-dots.md) | Scene changes joined by interface actions |
-| [Five logo reveals](references/logo-reveals.md) | Ways to earn the logo |
+| [Five logo reveals](references/logo-reveals.md), from a reel by [François Deverre](https://www.instagram.com/reel/DgDL18pvzlF/) | Ways to earn the logo |
 | [Design research](references/design-research.md) | How we research style before designing |
 
 ## FAQ

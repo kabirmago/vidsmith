@@ -2,6 +2,8 @@
 
 A hanging lamp lights a line of text, swings away and smears the words, then its beam lands on the logo, which sharpens from a gold blur and cools to white before the lamp leaves.
 
+![lamp-reveal preview](../../assets/techniques/lamp-reveal.gif)
+
 ```javascript
 $.evalFile(File($.fileName).parent.parent.fsName + "/lib.jsx");
 K.comp("lamp-reveal", 5);

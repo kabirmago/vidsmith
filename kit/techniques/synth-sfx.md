@@ -2,6 +2,8 @@
 
 Free fallback when you want no credits spent or the sound-effect queue is busy.
 
+![synth-sfx preview](../../assets/techniques/synth-sfx.gif)
+
 ```bash
 # whoosh: filtered pink noise that swells and fades
 ffmpeg -y -f lavfi -i "anoisesrc=color=pink:duration=0.6:amplitude=0.6" \

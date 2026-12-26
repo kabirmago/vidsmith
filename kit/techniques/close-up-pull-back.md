@@ -2,6 +2,8 @@
 
 Icons turn in a dashed ring; cut to a stroke so large it fills the frame; the view rides along it to a big dot, then snaps back in 0.2 s to show it was the logo all along. The camera is a parent null: its anchor follows the path, its scale does the zoom.
 
+![close-up-pull-back preview](../../assets/techniques/close-up-pull-back.gif)
+
 ```javascript
 $.evalFile(File($.fileName).parent.parent.fsName + "/lib.jsx");
 K.comp("close-up-pull-back", 5);

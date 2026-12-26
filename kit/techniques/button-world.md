@@ -2,6 +2,8 @@
 
 A small button grows until it fills the frame, covers a scene change, then shrinks into an object in the next shot. Change the scene while the frame is fully covered. Keep the button layer on top.
 
+![button-world preview](../../assets/techniques/button-world.gif)
+
 ```javascript
 $.evalFile(File($.fileName).parent.parent.fsName + "/lib.jsx");
 K.comp("button-world", 5);

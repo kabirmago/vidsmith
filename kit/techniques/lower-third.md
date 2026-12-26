@@ -2,6 +2,8 @@
 
 A large product name with a small tracked descriptor and a hairline, over a blurred dark scrim so it reads on any footage.
 
+![lower-third preview](../../assets/techniques/lower-third.gif)
+
 ```javascript
 $.evalFile(File($.fileName).parent.parent.fsName + "/lib.jsx");
 K.comp("lower-third", 4);

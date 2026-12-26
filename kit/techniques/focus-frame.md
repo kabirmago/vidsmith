@@ -2,6 +2,8 @@
 
 A busy product view narrows to one point: brackets swing in and spin, the panel rounds into a circle and shrinks to a dot, the brackets snap round it, then the name arrives. Says: messy data, focused.
 
+![focus-frame preview](../../assets/techniques/focus-frame.gif)
+
 ```javascript
 $.evalFile(File($.fileName).parent.parent.fsName + "/lib.jsx");
 K.comp("focus-frame", 5);

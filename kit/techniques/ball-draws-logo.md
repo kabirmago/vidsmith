@@ -2,6 +2,8 @@
 
 A shiny ball loops and leaves a soft trail, shrinking as if it were ink. The trail closes into the mark, the background flips dark, the mark turns pale and sharp, and the name takes its place beside it.
 
+![ball-draws-logo preview](../../assets/techniques/ball-draws-logo.gif)
+
 ```javascript
 $.evalFile(File($.fileName).parent.parent.fsName + "/lib.jsx");
 K.comp("ball-draws-logo", 5);

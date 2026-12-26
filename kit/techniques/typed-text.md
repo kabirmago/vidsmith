@@ -2,6 +2,8 @@
 
 An expression reveals one character at a time. Good for prompts and replies. Keep strings to one line each.
 
+![typed-text preview](../../assets/techniques/typed-text.gif)
+
 ```javascript
 $.evalFile(File($.fileName).parent.parent.fsName + "/lib.jsx");
 K.comp("typed-text", 4);

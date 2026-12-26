@@ -2,6 +2,8 @@
 
 Opening words blur away, two outline pieces arrive tilted and apart, then turn and slide into one rounded square. The name types on as the background goes dark, and the lockup settles smaller.
 
+![click-together preview](../../assets/techniques/click-together.gif)
+
 ```javascript
 $.evalFile(File($.fileName).parent.parent.fsName + "/lib.jsx");
 K.comp("click-together", 4);

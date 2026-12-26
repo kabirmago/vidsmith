@@ -2,6 +2,8 @@
 
 One huge word per beat over fast cuts, each settling from slightly oversized. Put cuts and words on the music.
 
+![word-per-beat preview](../../assets/techniques/word-per-beat.gif)
+
 ```javascript
 $.evalFile(File($.fileName).parent.parent.fsName + "/lib.jsx");
 K.comp("word-per-beat", 3);

@@ -2,6 +2,8 @@
 
 A pressed button stretches into a flat colour that wipes the whole screen; the next shot appears under a short fade of that colour.
 
+![button-flood preview](../../assets/techniques/button-flood.gif)
+
 ```javascript
 $.evalFile(File($.fileName).parent.parent.fsName + "/lib.jsx");
 K.comp("button-flood", 4);

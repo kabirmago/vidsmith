@@ -2,6 +2,8 @@
 
 A drawn cursor travels to a button and the button dips on the click. Land the cursor just before the press.
 
+![cursor-press preview](../../assets/techniques/cursor-press.gif)
+
 ```javascript
 $.evalFile(File($.fileName).parent.parent.fsName + "/lib.jsx");
 K.comp("cursor-press", 3);

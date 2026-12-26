@@ -2,6 +2,8 @@
 
 Keyframe the music down just before each line and back up after it, then fade out at the end. If two lines sit close together, skip the lift between them so keys do not overlap.
 
+![music-ducking preview](../../assets/techniques/music-ducking.gif)
+
 ```javascript
 $.evalFile(File($.fileName).parent.parent.fsName + "/lib.jsx");
 var MUSIC = "/path/to/music.wav"; // edit these
