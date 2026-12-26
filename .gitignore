@@ -1,0 +1,30 @@
+# media, fonts, AE projects: never commit
+*.mp4
+*.mov
+*.webm
+*.wav
+*.mp3
+*.aif
+*.m4a
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.svg
+*.psd
+*.ai
+*.eps
+*.pdf
+*.ttf
+*.otf
+*.woff*
+*.aep
+*.aepx
+*.log
+*Logs/
+.env*
+.DS_Store
+# local working folders
+kit/scratch/
+projects/
